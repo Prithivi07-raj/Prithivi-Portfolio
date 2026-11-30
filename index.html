@@ -1,1099 +1,664 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Prithivi Raj — Computer Science Engineering student specializing in Cyber Security, building digital experiences and technology projects.">
+  <title>Prithivi Raj | Digital Portfolio</title>
 
-  <meta name="theme-color" content="#080d0b">
-
-  <meta name="description"
-    content="Prithivi Raj — Computer Science Engineering student specializing in Cyber Security. Explore my projects, skills and development journey.">
-
-  <meta name="author" content="Prithivi Raj">
-
-  <title>Prithivi Raj | Cybersecurity & Developer Portfolio</title>
-
-  <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
-
-  <!-- MAIN CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-
 </head>
-
 <body>
 
-  <!-- ======================================
-       LOADING SCREEN
-  ======================================= -->
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
 
-  <div class="loader" id="loader">
+  <!-- NAVIGATION -->
+  <header class="nav">
+    <a href="#home" class="brand">PR<span>.</span></a>
 
-    <div class="loader-content">
-
-      <div class="loader-logo">
-        P<span>R.</span>
-      </div>
-
-      <div class="loader-line">
-        <div class="loader-progress"></div>
-      </div>
-
-      <p>INITIALIZING DIGITAL EXPERIENCE...</p>
-
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      AVAILABLE TO CONNECT
     </div>
 
-  </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
 
-
-  <!-- ======================================
-       HEADER / NAVIGATION
-  ======================================= -->
-
-  <header class="header">
-
-    <nav class="navbar container">
-
-      <a href="#home" class="logo">
-        PR<span>.</span>
-      </a>
-
-      <button
-        class="menu-toggle"
-        id="menu-toggle"
-        aria-label="Toggle navigation"
-        aria-controls="navigation"
-        aria-expanded="false"
-      >
-        <span></span>
-        <span></span>
-      </button>
-
-      <div class="navigation" id="navigation">
-
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#expertise">Expertise</a>
-        <a href="#work">Projects</a>
-        <a href="#journey">Journey</a>
-
-        <a href="#contact" class="nav-contact">
-          Let's Connect ↗
-        </a>
-
-      </div>
-
+    <nav class="nav-links" id="navLinks">
+      <a href="#about"><span>01</span> PROFILE</a>
+      <a href="#skills"><span>02</span> SKILLS</a>
+      <a href="#projects"><span>03</span> PROJECTS</a>
+      <a href="#certificates"><span>04</span> CREDENTIALS</a>
+      <a href="#contact"><span>05</span> CONTACT</a>
     </nav>
-
   </header>
 
-
+  <!-- HERO -->
   <main>
-
-    <!-- ======================================
-         HERO SECTION
-    ======================================= -->
-
     <section class="hero" id="home">
 
       <div class="hero-grid"></div>
-      <div class="hero-glow"></div>
+      <div class="hero-red-glow"></div>
 
-      <div class="container hero-content">
+      <div class="hero-content">
 
-        <div class="hero-left">
-
-          <div class="status">
-
-            <span class="status-dot"></span>
-
-            AVAILABLE FOR LEARNING & OPPORTUNITIES
-
-          </div>
-
-          <p class="hero-eyebrow">
-            HELLO, I'M
-          </p>
-
-          <h1>
-            Prithivi
-            <span>Raj<span class="lime-dot">.</span></span>
-          </h1>
-
-          <div class="hero-role">
-
-            <span class="role-line"></span>
-
-            CYBERSECURITY ENTHUSIAST
-
-            <span> / </span>
-
-            DEVELOPER
-
-          </div>
-
-          <p class="hero-description">
-
-            Computer Science Engineering student specializing
-            in Cyber Security. Exploring technology, building
-            projects and developing solutions through code.
-
-          </p>
-
-          <div class="hero-buttons">
-
-            <a href="#work" class="button-primary">
-
-              EXPLORE MY WORK
-
-              <span>↗</span>
-
-            </a>
-
-            <a href="#contact" class="button-secondary">
-
-              CONTACT ME
-
-            </a>
-
-          </div>
-
+        <div class="hero-meta reveal">
+          <span>PORTFOLIO / 2026</span>
+          <span class="meta-right">CS ENGINEERING × CYBER SECURITY</span>
         </div>
 
+        <div class="hero-main">
 
-        <!-- 3D VISUAL -->
+          <div class="hero-text">
+            <div class="eyebrow reveal">
+              <span class="line"></span>
+              DIGITAL IDENTITY — 001
+            </div>
 
-        <div class="hero-visual">
+            <h1 class="hero-title reveal">
+              PRITHIVI
+              <span>RAJ<span class="red-dot">.</span></span>
+            </h1>
 
-          <canvas id="scene"></canvas>
+            <div class="hero-sub reveal">
+              <p>
+                I build things for the digital world.
+                <span class="hero-highlight">Exploring code, security & technology.</span>
+              </p>
+            </div>
 
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
+            <div class="terminal reveal">
+              <div class="terminal-head">
+                <div class="terminal-dots">
+                  <i></i><i></i><i></i>
+                </div>
+                <span>identity.sh</span>
+                <span>SYS/01</span>
+              </div>
 
-          <div class="visual-label label-top">
+              <div class="terminal-body">
+                <p><span class="prompt">></span> whoami</p>
+                <p class="terminal-answer">Computer Science Engineer</p>
 
-            <span>SECURE SYSTEMS</span>
-            <span>01 / 03</span>
+                <p><span class="prompt">></span> specialization</p>
+                <p class="terminal-answer">Cyber Security</p>
 
+                <p><span class="prompt">></span> university</p>
+                <p class="terminal-answer">Rajalakshmi Engineering College</p>
+
+                <p><span class="prompt">></span> graduation</p>
+                <p class="terminal-answer">2028 <span class="typing-cursor">_</span></p>
+              </div>
+            </div>
+
+            <div class="hero-actions reveal">
+              <a href="#projects" class="btn-primary">
+                EXPLORE PROJECTS <span>↗</span>
+              </a>
+              <a href="#contact" class="btn-secondary">
+                LET'S CONNECT <span>↗</span>
+              </a>
+            </div>
           </div>
 
-          <div class="visual-label label-bottom">
+          <div class="portrait-wrap reveal">
+            <div class="portrait-top-label">
+              <span>SUBJECT / PR-07</span>
+              <span>IND / 001</span>
+            </div>
 
-            <span>BUILD / LEARN / INNOVATE</span>
-            <span>ONLINE</span>
+            <div class="portrait-frame">
+              <div class="portrait-back"></div>
+              <img src="assets/profile.jpg" alt="Portrait of Prithivi Raj" class="portrait">
+              <div class="portrait-shade"></div>
+              <div class="portrait-scan"></div>
+
+              <div class="portrait-corner corner-tl"></div>
+              <div class="portrait-corner corner-tr"></div>
+              <div class="portrait-corner corner-bl"></div>
+              <div class="portrait-corner corner-br"></div>
+
+              <div class="portrait-index">07</div>
+
+              <div class="portrait-caption">
+                <div>
+                  <span>IDENTITY</span>
+                  <strong>PRITHIVI RAJ</strong>
+                </div>
+                <div class="caption-symbol">+</div>
+              </div>
+            </div>
+
+            <div class="portrait-bottom-label">
+              <span>SECURE / DIGITAL / CREATIVE</span>
+              <span class="rotating-label">SCROLL TO EXPLORE ↓</span>
+            </div>
 
           </div>
-
         </div>
 
-
-        <div class="hero-index">
-
-          <span>PORTFOLIO — 2026</span>
-
-          <span>SCROLL TO EXPLORE ↓</span>
-
+        <div class="hero-footer reveal">
+          <span>DESIGNED TO THINK. BUILT TO CREATE.</span>
+          <span>01 — 06</span>
         </div>
-
       </div>
-
     </section>
 
-
-    <!-- ======================================
-         MARQUEE
-    ======================================= -->
-
-    <div class="marquee">
-
-      <div class="marquee-track">
-
-        <span>CYBERSECURITY ✳</span>
-        <span>SOFTWARE DEVELOPMENT ✳</span>
-        <span>PROBLEM SOLVING ✳</span>
-        <span>INNOVATION ✳</span>
-        <span>WEB DEVELOPMENT ✳</span>
-
-        <span>CYBERSECURITY ✳</span>
-        <span>SOFTWARE DEVELOPMENT ✳</span>
-        <span>PROBLEM SOLVING ✳</span>
-        <span>INNOVATION ✳</span>
-        <span>WEB DEVELOPMENT ✳</span>
-
+    <!-- ABOUT -->
+    <section class="about section-padding" id="about">
+      <div class="section-head reveal">
+        <span class="section-number">01 / PROFILE</span>
+        <span class="section-line"></span>
+        <span class="section-small">PERSONAL DOSSIER</span>
       </div>
 
-    </div>
+      <div class="about-layout">
+        <div class="about-left reveal">
+          <div class="vertical-label">PROFILE DATA</div>
 
+          <h2 class="section-title">
+            A mind built
+            <span>to explore.</span>
+          </h2>
 
-    <!-- ======================================
-         ABOUT SECTION
-    ======================================= -->
-
-    <section class="about section" id="about">
-
-      <div class="container">
-
-        <div class="section-top">
-
-          <span class="section-number">01 / ABOUT ME</span>
-
-          <div class="section-line"></div>
-
-          <span class="section-tag">INTRODUCTION</span>
-
-        </div>
-
-
-        <div class="about-grid">
-
-          <div class="about-heading">
-
-            <p class="small-label">
-              WHO I AM
-            </p>
-
-            <h2>
-              Beyond<br>
-              the <span>code.</span>
-            </h2>
-
-          </div>
-
-
-          <div class="about-text">
-
-            <p class="about-lead">
-
-              I'm Prithivi Raj, a Computer Science Engineering
-              student interested in cybersecurity and software
-              development.
-
-            </p>
-
+          <div class="about-quote">
+            <span class="quote-mark">“</span>
             <p>
-
-              Currently pursuing my B.E. in Computer Science
-              and Engineering with a specialization in Cyber
-              Security at Rajalakshmi Engineering College.
-
-              I enjoy exploring technology, developing projects
-              and continuously learning new concepts.
-
+              Curiosity drives me to understand how things work,
+              build solutions and explore the security of digital systems.
             </p>
+          </div>
+        </div>
 
+        <div class="about-right reveal">
+          <p class="about-description">
+            I'm a Computer Science and Engineering student specializing in
+            Cyber Security at Rajalakshmi Engineering College.
+            I enjoy building practical projects, exploring new technologies
+            and continuously improving my programming and problem-solving skills.
+          </p>
 
-            <div class="about-details">
-
-              <div>
-
-                <span>EDUCATION</span>
-
-                <strong>
-                  B.E. Computer Science and Engineering
-                </strong>
-
-              </div>
-
-
-              <div>
-
-                <span>SPECIALIZATION</span>
-
-                <strong>
-                  Cyber Security
-                </strong>
-
-              </div>
-
-
-              <div>
-
-                <span>INSTITUTION</span>
-
-                <strong>
-                  Rajalakshmi Engineering College
-                </strong>
-
-              </div>
-
-
-              <div>
-
-                <span>GRADUATION</span>
-
-                <strong>
-                  2028
-                </strong>
-
-              </div>
-
+          <div class="dossier-list">
+            <div class="dossier-row">
+              <span>NAME</span>
+              <strong>Prithivi Raj</strong>
             </div>
 
+            <div class="dossier-row">
+              <span>DEGREE</span>
+              <strong>B.E. Computer Science</strong>
+            </div>
+
+            <div class="dossier-row">
+              <span>FOCUS</span>
+              <strong>Cyber Security</strong>
+            </div>
+
+            <div class="dossier-row">
+              <span>INSTITUTION</span>
+              <strong>Rajalakshmi Engineering College</strong>
+            </div>
+
+            <div class="dossier-row">
+              <span>GRADUATION</span>
+              <strong>2028</strong>
+            </div>
+
+            <div class="dossier-row">
+              <span>STATUS</span>
+              <strong class="status-text">LEARNING / BUILDING</strong>
+            </div>
           </div>
 
+          <div class="about-bottom">
+            <span>PROFILE COMPLETE</span>
+            <span>06 / 06 ENTRIES</span>
+          </div>
         </div>
-
       </div>
-
     </section>
 
-
-    <!-- ======================================
-         EXPERTISE / SKILLS
-    ======================================= -->
-
-    <section class="expertise section" id="expertise">
-
-      <div class="container">
-
-        <div class="section-top">
-
-          <span class="section-number">02 / EXPERTISE</span>
-
-          <div class="section-line"></div>
-
-          <span class="section-tag">TECH STACK</span>
-
-        </div>
-
-
-        <div class="expertise-heading">
-
-          <div>
-
-            <p class="small-label">
-              WHAT I WORK WITH
-            </p>
-
-            <h2>
-              Skills &<br>
-              <span>tools.</span>
-            </h2>
-
-          </div>
-
-          <p>
-
-            Technologies and tools I am learning and using
-            while building my development projects.
-
-          </p>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-
-          <div class="skill-card">
-
-            <span class="skill-index">01</span>
-
-            <div class="skill-icon">J</div>
-
-            <h3>Java</h3>
-
-            <p>Programming</p>
-
-          </div>
-
-
-          <div class="skill-card">
-
-            <span class="skill-index">02</span>
-
-            <div class="skill-icon">Py</div>
-
-            <h3>Python</h3>
-
-            <p>Programming</p>
-
-          </div>
-
-
-          <div class="skill-card">
-
-            <span class="skill-index">03</span>
-
-            <div class="skill-icon">H</div>
-
-            <h3>HTML & CSS</h3>
-
-            <p>Frontend Development</p>
-
-          </div>
-
-
-          <div class="skill-card">
-
-            <span class="skill-index">04</span>
-
-            <div class="skill-icon">JS</div>
-
-            <h3>JavaScript</h3>
-
-            <p>Web Development</p>
-
-          </div>
-
-
-          <div class="skill-card">
-
-            <span class="skill-index">05</span>
-
-            <div class="skill-icon">DB</div>
-
-            <h3>SQL</h3>
-
-            <p>Database</p>
-
-          </div>
-
-
-          <div class="skill-card">
-
-            <span class="skill-index">06</span>
-
-            <div class="skill-icon">Git</div>
-
-            <h3>Git & GitHub</h3>
-
-            <p>Version Control</p>
-
-          </div>
-
-        </div>
-
-
-        <div class="skills-note">
-
-          <span class="status-dot"></span>
-
-          CONTINUOUSLY LEARNING AND IMPROVING
-
-        </div>
-
+    <!-- SKILLS -->
+    <section class="skills section-padding" id="skills">
+      <div class="section-head reveal">
+        <span class="section-number">02 / CAPABILITIES</span>
+        <span class="section-line"></span>
+        <span class="section-small">TECHNICAL INVENTORY</span>
       </div>
 
+      <div class="skills-intro reveal">
+        <h2 class="section-title">
+          Tools of the
+          <span>trade.</span>
+        </h2>
+        <p>Technologies and tools I use while learning, building and experimenting.</p>
+      </div>
+
+      <div class="skill-table reveal">
+        <div class="skill-table-head">
+          <span>REF</span>
+          <span>TECHNOLOGY</span>
+          <span>DOMAIN</span>
+          <span>STATUS</span>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-index">01</span>
+          <span class="skill-name">Java</span>
+          <span class="skill-domain">PROGRAMMING</span>
+          <span class="skill-status"><i></i> ACTIVE</span>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-index">02</span>
+          <span class="skill-name">Python</span>
+          <span class="skill-domain">PROGRAMMING</span>
+          <span class="skill-status"><i></i> ACTIVE</span>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-index">03</span>
+          <span class="skill-name">HTML / CSS</span>
+          <span class="skill-domain">WEB DEVELOPMENT</span>
+          <span class="skill-status"><i></i> ACTIVE</span>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-index">04</span>
+          <span class="skill-name">JavaScript</span>
+          <span class="skill-domain">WEB DEVELOPMENT</span>
+          <span class="skill-status"><i></i> ACTIVE</span>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-index">05</span>
+          <span class="skill-name">SQL</span>
+          <span class="skill-domain">DATABASE</span>
+          <span class="skill-status"><i></i> ACTIVE</span>
+        </div>
+
+        <div class="skill-row">
+          <span class="skill-index">06</span>
+          <span class="skill-name">Git / GitHub</span>
+          <span class="skill-domain">VERSION CONTROL</span>
+          <span class="skill-status"><i></i> ACTIVE</span>
+        </div>
+      </div>
+
+      <div class="skills-footer reveal">
+        <span>CONTINUOUS LEARNING</span>
+        <div class="skills-bar"><span></span></div>
+        <span>IN PROGRESS</span>
+      </div>
     </section>
 
+    <!-- PROJECT ARCHIVE -->
+    <section class="projects section-padding" id="projects">
+      <div class="section-head reveal">
+        <span class="section-number">03 / PROJECTS</span>
+        <span class="section-line"></span>
+        <span class="section-small">PROJECT ARCHIVE</span>
+      </div>
 
-    <!-- ======================================
-         PROJECTS SECTION
-    ======================================= -->
+      <div class="projects-intro reveal">
+        <div>
+          <h2 class="section-title">
+            Things I've
+            <span>engineered.</span>
+          </h2>
+        </div>
+        <p>Selected experiments, applications and builds from my development journey.</p>
+      </div>
 
-    <section class="work section" id="work">
+      <div class="archive-layout reveal">
 
-      <div class="container">
+        <div class="archive-list" role="tablist" aria-label="Projects">
 
-        <div class="section-top">
+          <button class="project-selector active"
+            role="tab" aria-selected="true" data-project="0">
+            <span class="project-selector-number">01</span>
+            <span class="project-selector-info">
+              <strong>CloudVault</strong>
+              <small>STORAGE / APPLICATION</small>
+            </span>
+            <span class="project-arrow">↗</span>
+          </button>
 
-          <span class="section-number">03 / SELECTED WORK</span>
+          <button class="project-selector"
+            role="tab" aria-selected="false" data-project="1">
+            <span class="project-selector-number">02</span>
+            <span class="project-selector-info">
+              <strong>Logistics Dashboard</strong>
+              <small>DASHBOARD / DATA</small>
+            </span>
+            <span class="project-arrow">↗</span>
+          </button>
 
-          <div class="section-line"></div>
+          <button class="project-selector"
+            role="tab" aria-selected="false" data-project="2">
+            <span class="project-selector-number">03</span>
+            <span class="project-selector-info">
+              <strong>FindIt</strong>
+              <small>APPLICATION / UTILITY</small>
+            </span>
+            <span class="project-arrow">↗</span>
+          </button>
 
-          <span class="section-tag">PROJECT ARCHIVE</span>
+          <button class="project-selector"
+            role="tab" aria-selected="false" data-project="3">
+            <span class="project-selector-number">04</span>
+            <span class="project-selector-info">
+              <strong>LinkSentinel</strong>
+              <small>CYBER SECURITY / HACKATHON</small>
+            </span>
+            <span class="project-arrow">↗</span>
+          </button>
 
         </div>
 
+        <div class="project-detail" role="tabpanel">
+          <div class="project-preview">
+            <div class="preview-top">
+              <span id="projectCategory">PROJECT / 01</span>
+              <span>PREVIEW</span>
+            </div>
 
-        <div class="work-heading">
+            <div class="preview-image-wrap">
+              <img id="projectImage" src="assets/cloudvault.png" alt="CloudVault project screenshot">
+              <div class="preview-overlay"></div>
+              <span class="preview-watermark" id="previewWatermark">01</span>
+            </div>
 
-          <div>
-
-            <p class="small-label">
-              MY PROJECTS
-            </p>
-
-            <h2>
-              Built with<br>
-              <span>purpose.</span>
-            </h2>
-
+            <div class="preview-bottom">
+              <span id="projectLabel">CLOUDVAULT</span>
+              <span>PROJECT ARCHIVE</span>
+            </div>
           </div>
 
-          <p>
+          <div class="project-information">
+            <div class="project-info-meta">
+              <span id="projectNumber">ARCHIVE ENTRY — 01</span>
+              <span class="project-availability">● DOCUMENTED</span>
+            </div>
 
-            A collection of projects exploring software
-            development, cybersecurity, problem-solving
-            and practical innovation.
+            <h3 id="projectTitle">CloudVault</h3>
 
-          </p>
+            <p id="projectDescription">
+              A project designed around cloud storage and digital file management.
+            </p>
 
-        </div>
+            <div class="project-tags" id="projectTags">
+              <span>PROJECT</span>
+              <span>DEVELOPMENT</span>
+            </div>
 
-
-        <div class="project-grid">
-
-
-          <!-- PROJECT 01: CLOUDVAULT -->
-
-          <article class="project-card">
-
-            <a
-              class="project-image-wrap"
-              href="https://github.com/Prithivi07-raj/CloudVault"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="View CloudVault on GitHub"
-            >
-
-              <img
-                src="assets/cloudvault.png"
-                alt="CloudVault project screenshot"
-                class="project-image"
-              >
-
-              <div class="image-overlay"></div>
-
-              <span class="image-number">
-                PROJECT / 01
-              </span>
-
-              <span class="project-open">↗</span>
-
-            </a>
-
-
-            <div class="project-details">
-
-              <div>
-
-                <p class="project-category">
-                  PROJECT / DEVELOPMENT
-                </p>
-
-                <h3>CloudVault</h3>
-
-              </div>
-
-
-              <a
-                class="project-arrow"
+            <div class="project-info-bottom">
+              <a id="projectLink"
                 href="https://github.com/Prithivi07-raj/CloudVault"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open CloudVault source code"
-              >↗</a>
+                target="_blank" rel="noopener noreferrer"
+                class="project-github">
+                VIEW SOURCE <span>↗</span>
+              </a>
 
+              <span class="project-counter" id="projectCounter">01 / 04</span>
             </div>
-
-
-            <p class="project-description">
-
-              Explore my CloudVault project and its implementation
-              through the source code on GitHub.
-
-            </p>
-
-
-            <div class="project-tags">
-
-              <span>Development</span>
-              <span>GitHub</span>
-              <span>CloudVault</span>
-
-            </div>
-
-
-            <a
-              class="source-link"
-              href="https://github.com/Prithivi07-raj/CloudVault"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-
-              VIEW SOURCE CODE ↗
-
-            </a>
-
-          </article>
-
-
-
-          <!-- PROJECT 02: LOGISTICS DASHBOARD -->
-
-          <article class="project-card">
-
-            <a
-              class="project-image-wrap"
-              href="https://github.com/Prithivi07-raj/logistics-dashboard"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="View Logistics Dashboard on GitHub"
-            >
-
-              <img
-                src="assets/logistics-dashboard.png"
-                alt="Logistics Dashboard project screenshot"
-                class="project-image"
-              >
-
-              <div class="image-overlay"></div>
-
-              <span class="image-number">
-                PROJECT / 02
-              </span>
-
-              <span class="project-open">↗</span>
-
-            </a>
-
-
-            <div class="project-details">
-
-              <div>
-
-                <p class="project-category">
-                  PROJECT / DASHBOARD
-                </p>
-
-                <h3>Logistics Dashboard</h3>
-
-              </div>
-
-
-              <a
-                class="project-arrow"
-                href="https://github.com/Prithivi07-raj/logistics-dashboard"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open Logistics Dashboard source code"
-              >↗</a>
-
-            </div>
-
-
-            <p class="project-description">
-
-              Explore my Logistics Dashboard project and its
-              implementation through the source code on GitHub.
-
-            </p>
-
-
-            <div class="project-tags">
-
-              <span>Dashboard</span>
-              <span>Development</span>
-              <span>GitHub</span>
-
-            </div>
-
-
-            <a
-              class="source-link"
-              href="https://github.com/Prithivi07-raj/logistics-dashboard"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-
-              VIEW SOURCE CODE ↗
-
-            </a>
-
-          </article>
-
-
-
-          <!-- PROJECT 03: FINDIT -->
-
-          <article class="project-card">
-
-            <a
-              class="project-image-wrap"
-              href="https://github.com/Prithivi07-raj/FindIt"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="View FindIt on GitHub"
-            >
-
-              <img
-                src="assets/findit.png"
-                alt="FindIt project screenshot"
-                class="project-image"
-              >
-
-              <div class="image-overlay"></div>
-
-              <span class="image-number">
-                PROJECT / 03
-              </span>
-
-              <span class="project-open">↗</span>
-
-            </a>
-
-
-            <div class="project-details">
-
-              <div>
-
-                <p class="project-category">
-                  PROJECT / DEVELOPMENT
-                </p>
-
-                <h3>FindIt</h3>
-
-              </div>
-
-
-              <a
-                class="project-arrow"
-                href="https://github.com/Prithivi07-raj/FindIt"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open FindIt source code"
-              >↗</a>
-
-            </div>
-
-
-            <p class="project-description">
-
-              Explore FindIt, its implementation and project
-              source code on GitHub.
-
-            </p>
-
-
-            <div class="project-tags">
-
-              <span>Development</span>
-              <span>GitHub</span>
-              <span>FindIt</span>
-
-            </div>
-
-
-            <a
-              class="source-link"
-              href="https://github.com/Prithivi07-raj/FindIt"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-
-              VIEW SOURCE CODE ↗
-
-            </a>
-
-          </article>
-
-
-
-          <!-- PROJECT 04: LINKSENTINEL -->
-
-          <article class="project-card">
-
-            <a
-              class="project-image-wrap"
-              href="https://github.com/Prithivi07-raj/LinkSentinel"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="View LinkSentinel on GitHub"
-            >
-
-              <img
-                src="assets/linksentinel.png"
-                alt="LinkSentinel hackathon project screenshot"
-                class="project-image"
-              >
-
-              <div class="image-overlay"></div>
-
-              <span class="image-number">
-                PROJECT / 04
-              </span>
-
-              <span class="project-open">↗</span>
-
-            </a>
-
-
-            <div class="project-details">
-
-              <div>
-
-                <p class="project-category">
-                  HACKATHON PROJECT
-                </p>
-
-                <h3>LinkSentinel</h3>
-
-              </div>
-
-
-              <a
-                class="project-arrow"
-                href="https://github.com/Prithivi07-raj/LinkSentinel"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open LinkSentinel source code"
-              >↗</a>
-
-            </div>
-
-
-            <p class="project-description">
-
-              Explore LinkSentinel, my hackathon project,
-              and its source code on GitHub.
-
-            </p>
-
-
-            <div class="project-tags">
-
-              <span>Cybersecurity</span>
-              <span>Hackathon</span>
-              <span>GitHub</span>
-
-            </div>
-
-
-            <a
-              class="source-link"
-              href="https://github.com/Prithivi07-raj/LinkSentinel"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-
-              VIEW SOURCE CODE ↗
-
-            </a>
-
-          </article>
-
-
+          </div>
         </div>
-
       </div>
 
+      <div class="projects-end reveal">
+        <span>END OF PROJECT ARCHIVE</span>
+        <span>MORE EXPERIMENTS TO COME ↗</span>
+      </div>
     </section>
 
+    <!-- CERTIFICATES -->
+    <section class="certificates section-padding" id="certificates">
+      <div class="section-head reveal">
+        <span class="section-number">04 / CREDENTIALS</span>
+        <span class="section-line"></span>
+        <span class="section-small">VERIFICATION ARCHIVE</span>
+      </div>
 
-    <!-- ======================================
-         JOURNEY
-    ======================================= -->
-
-    <section class="journey section" id="journey">
-
-      <div class="container">
-
-        <div class="section-top">
-
-          <span class="section-number">04 / MY JOURNEY</span>
-
-          <div class="section-line"></div>
-
-          <span class="section-tag">MILESTONES</span>
-
-        </div>
-
-
-        <p class="small-label">
-          EDUCATION & EXPERIENCE
-        </p>
-
-        <h2>
-          The <span>journey.</span>
+      <div class="cert-intro reveal">
+        <h2 class="section-title">
+          Proof of
+          <span>progress.</span>
         </h2>
+        <p>Learning experiences and milestones documented through certifications.</p>
+      </div>
 
+      <div class="cert-grid">
 
-        <div class="timeline">
-
-
-          <div class="timeline-item">
-
-            <div class="timeline-year">
-              2024 — 2028
-            </div>
-
-            <div class="timeline-content">
-
-              <span class="timeline-dot"></span>
-
-              <p class="timeline-label">
-                EDUCATION
-              </p>
-
-              <h3>
-                Rajalakshmi Engineering College
-              </h3>
-
-              <p>
-
-                B.E. Computer Science and Engineering,
-                specializing in Cyber Security.
-
-              </p>
-
-            </div>
-
+        <article class="cert-item reveal">
+          <div class="cert-image-container">
+            <img src="assets/internpe-certificate.png"
+              alt="InternPe Cyber Security Internship Certificate">
+            <button class="cert-view" data-cert="0" aria-label="View InternPe certificate">
+              VIEW DOCUMENT <span>↗</span>
+            </button>
+            <span class="cert-stamp">CERT / 001</span>
           </div>
 
-
-
-          <div class="timeline-item">
-
-            <div class="timeline-year">
-              HACKATHON
-            </div>
-
-            <div class="timeline-content">
-
-              <span class="timeline-dot"></span>
-
-              <p class="timeline-label">
-                PROJECT EXPERIENCE
-              </p>
-
-              <h3>
-                LinkSentinel
-              </h3>
-
-              <p>
-
-                Hackathon project. Explore the implementation
-                and source code through my GitHub repository.
-
-              </p>
-
-            </div>
-
+          <div class="cert-meta">
+            <span>01 / INTERNSHIP</span>
+            <span>2026</span>
           </div>
 
+          <h3>Cyber Security Internship</h3>
+          <p>InternPe</p>
 
-        </div>
+          <div class="cert-date">
+            <span>22 DEC 2025</span>
+            <span>—</span>
+            <span>04 JAN 2026</span>
+          </div>
+        </article>
+
+        <article class="cert-item reveal">
+          <div class="cert-image-container">
+            <img src="assets/pantech-iot-certificate.png"
+              alt="Pantech Solutions Internet of Things Certificate">
+            <button class="cert-view" data-cert="1" aria-label="View IoT certificate">
+              VIEW DOCUMENT <span>↗</span>
+            </button>
+            <span class="cert-stamp">CERT / 002</span>
+          </div>
+
+          <div class="cert-meta">
+            <span>02 / TRAINING</span>
+            <span>2026</span>
+          </div>
+
+          <h3>Internet of Things (IoT)</h3>
+          <p>Pantech Solutions Pvt. Ltd.</p>
+
+          <div class="cert-date">
+            <span>10 JUN 2026</span>
+            <span>—</span>
+            <span>10 JUL 2026</span>
+          </div>
+        </article>
 
       </div>
 
+      <div class="cert-footer reveal">
+        <span>DOCUMENTS / 02</span>
+        <span>CLICK TO INSPECT</span>
+      </div>
     </section>
 
+    <!-- JOURNEY -->
+    <section class="journey section-padding" id="journey">
+      <div class="section-head reveal">
+        <span class="section-number">05 / JOURNEY</span>
+        <span class="section-line"></span>
+        <span class="section-small">TIMELINE</span>
+      </div>
 
-    <!-- ======================================
-         CONTACT
-    ======================================= -->
+      <div class="journey-intro reveal">
+        <h2 class="section-title">
+          In the
+          <span>making.</span>
+        </h2>
+      </div>
 
-    <section class="contact section" id="contact">
+      <div class="timeline">
 
-      <div class="contact-grid"></div>
-
-      <div class="container contact-content">
-
-        <div class="section-top">
-
-          <span class="section-number">
-            05 / CONTACT
-          </span>
-
-          <div class="section-line"></div>
-
-          <span class="section-tag">
-            GET IN TOUCH
-          </span>
-
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2024 — 2028</div>
+          <div class="timeline-node"></div>
+          <div class="timeline-content">
+            <span>EDUCATION / 001</span>
+            <h3>B.E. Computer Science & Engineering</h3>
+            <p>Rajalakshmi Engineering College</p>
+            <small>Specialization: Cyber Security</small>
+          </div>
         </div>
 
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2025 — 2026</div>
+          <div class="timeline-node"></div>
+          <div class="timeline-content">
+            <span>EXPERIENCE / 002</span>
+            <h3>Cyber Security Internship</h3>
+            <p>InternPe</p>
+            <small>22 December 2025 — 04 January 2026</small>
+          </div>
+        </div>
 
-        <p class="contact-eyebrow">
-          HAVE A PROJECT OR IDEA?
-        </p>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2026</div>
+          <div class="timeline-node"></div>
+          <div class="timeline-content">
+            <span>TRAINING / 003</span>
+            <h3>Internet of Things</h3>
+            <p>Pantech Solutions Pvt. Ltd.</p>
+            <small>10 June 2026 — 10 July 2026</small>
+          </div>
+        </div>
 
-
-        <h2>
-          Let's build<br>
-          <span>something.</span>
-        </h2>
-
-
-        <a
-          href="mailto:prithiviraj.s.2024.csecs@rajalakshmi.edu.in"
-          class="contact-email"
-        >
-
-          prithiviraj.s.2024.csecs@rajalakshmi.edu.in
-
-        </a>
-
-
-        <div class="social-links">
-
-          <a
-            href="https://github.com/Prithivi07-raj"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-
-            GITHUB ↗
-
-          </a>
-
-
-          <a
-            href="https://www.linkedin.com/in/prithivi-raj-090174332/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-
-            LINKEDIN ↗
-
-          </a>
-
-
-          <a
-            href="mailto:prithiviraj.s.2024.csecs@rajalakshmi.edu.in"
-          >
-
-            EMAIL ↗
-
-          </a>
-
+        <div class="timeline-item future reveal">
+          <div class="timeline-year">ONGOING</div>
+          <div class="timeline-node"></div>
+          <div class="timeline-content">
+            <span>MISSION / 004</span>
+            <h3>Explore. Build. Learn.</h3>
+            <p>Expanding technical knowledge through projects and exploration.</p>
+            <small>STATUS / ACTIVE</small>
+          </div>
         </div>
 
       </div>
+    </section>
 
+    <!-- CONTACT -->
+    <section class="contact section-padding" id="contact">
+      <div class="section-head reveal">
+        <span class="section-number">06 / CONNECTION</span>
+        <span class="section-line"></span>
+        <span class="section-small">OPEN CHANNEL</span>
+      </div>
+
+      <div class="contact-layout reveal">
+        <div class="contact-main">
+          <span class="contact-eyebrow">LET'S CONNECT /</span>
+
+          <h2>
+            Have an idea?
+            <span>Let's build.</span>
+          </h2>
+
+          <p>
+            Interested in technology, projects or collaboration?
+            Reach out and let's connect.
+          </p>
+
+          <a class="contact-email"
+            href="mailto:prithiviraj.s.2024.csecs@rajalakshmi.edu.in">
+            SEND A MESSAGE <span>↗</span>
+          </a>
+        </div>
+
+        <div class="contact-terminal">
+          <div class="terminal-head">
+            <div class="terminal-dots">
+              <i></i><i></i><i></i>
+            </div>
+            <span>contact.log</span>
+            <span>SYS/06</span>
+          </div>
+
+          <div class="contact-log">
+            <div class="contact-log-row">
+              <span>01</span>
+              <a href="mailto:prithiviraj.s.2024.csecs@rajalakshmi.edu.in">
+                EMAIL <span>↗</span>
+              </a>
+            </div>
+
+            <div class="contact-log-row">
+              <span>02</span>
+              <a href="https://github.com/Prithivi07-raj"
+                target="_blank" rel="noopener noreferrer">
+                GITHUB <span>↗</span>
+              </a>
+            </div>
+
+            <div class="contact-log-row">
+              <span>03</span>
+              <a href="https://www.linkedin.com/in/prithivi-raj-090174332/"
+                target="_blank" rel="noopener noreferrer">
+                LINKEDIN <span>↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-log-footer">
+            <span>CONNECTION STATUS</span>
+            <span><i></i> OPEN</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-big-text reveal">
+        PR<span>.</span>
+      </div>
+
+      <div class="end-file reveal">
+        <span>END OF FILE — PRITHIVI RAJ</span>
+        <span>© <span id="year"></span> / ALL SYSTEMS NOMINAL</span>
+      </div>
     </section>
 
   </main>
 
-
-  <!-- ======================================
-       FOOTER
-  ======================================= -->
-
-  <footer class="footer">
-
-    <div class="container footer-content">
-
-      <a href="#home" class="footer-logo">
-        PR<span>.</span>
-      </a>
-
-      <p>
-        © <span id="year">2026</span> PRITHIVI RAJ.
-        BUILT WITH CURIOSITY.
-      </p>
-
-      <p>
-        DESIGNED FOR THE DIGITAL FRONTIER.
-      </p>
-
+  <!-- CERTIFICATE VIEWER -->
+  <div class="cert-modal" id="certModal" aria-hidden="true">
+    <div class="cert-modal-top">
+      <span id="modalCertLabel">DOCUMENT / 001</span>
+      <button id="closeModal" aria-label="Close certificate viewer">✕ CLOSE</button>
     </div>
 
-  </footer>
+    <div class="cert-modal-body">
+      <button class="modal-arrow" id="prevCert" aria-label="Previous certificate">←</button>
+      <img id="modalCertImage" src="" alt="Certificate enlarged">
+      <button class="modal-arrow" id="nextCert" aria-label="Next certificate">→</button>
+    </div>
 
+    <div class="cert-modal-footer">
+      <span id="modalCertName">CERTIFICATE</span>
+      <span id="modalCertCounter">01 / 02</span>
+    </div>
+  </div>
 
-  <!-- MAIN JAVASCRIPT -->
-  <script type="module" src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
-
 </html>
