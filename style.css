@@ -6895,3 +6895,102 @@ select:focus-visible {
     transition: none;
   }
 }
+
+/* =================================
+   GLOBAL CYBERPUNK TYPOGRAPHY
+================================= */
+
+/* Main website font */
+body,
+button,
+input,
+textarea,
+select {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+/* All headings */
+h1, h2, h3, h4, h5, h6,
+.hero-title,
+.section-heading,
+.project-card h3,
+.about-main-card h3,
+.skill-panel h3 {
+    font-family: "Space Grotesk", sans-serif;
+    letter-spacing: -0.035em;
+}
+
+/* Hero name */
+.hero .hero-title,
+.hero .hero-pop-letter {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 700;
+}
+
+/* Technical elements */
+.section-kicker,
+.nav-status,
+.terminal-window-title,
+.terminal-live,
+.contact-prompt,
+.contact-terminal-footer,
+.contact-social-heading,
+.project-number,
+.project-category,
+.journey-date,
+.rotating-label {
+    font-family: "JetBrains Mono", monospace;
+}
+
+/* Navigation and buttons */
+.nav a,
+button,
+.btn-primary,
+.btn-secondary,
+.contact-socials a {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 600;
+}
+
+/* Better paragraph readability */
+p,
+.about-info-card,
+.skill-panel,
+.project-card,
+.contact-message {
+    font-family: "Space Grotesk", sans-serif;
+    line-height: 1.7;
+}
+
+/* FIX: KEEP PRITHIVI ON ONE LINE */
+
+.hero .hero-title {
+    max-width: 100%;
+    width: 100%;
+}
+
+.hero .hero-name-first {
+    display: block;
+    white-space: nowrap;
+    font-size: clamp(42px, 7vw, 88px);
+    letter-spacing: 0.025em;
+    line-height: 1.1;
+}
+
+.hero .hero-name-second {
+    display: block;
+    white-space: nowrap;
+    letter-spacing: 0.04em;
+}
+
+/* Mobile adjustment */
+@media (max-width: 600px) {
+    .hero .hero-name-first {
+        font-size: clamp(34px, 10vw, 58px);
+        letter-spacing: 0.01em;
+    }
+
+    .hero .hero-name-second {
+        font-size: clamp(42px, 12vw, 65px);
+    }
+}
