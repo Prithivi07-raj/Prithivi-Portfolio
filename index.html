@@ -4,41 +4,186 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#090909">
+  <meta name="theme-color" content="#050807">
   <meta name="description" content="Prithivi Raj — Computer Science Engineering student specializing in Cyber Security, building digital experiences and technology projects.">
   <title>Prithivi Raj | Digital Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+
+<!-- CINEMATIC SYSTEM ENTRY -->
+<div class="intro-screen" id="introScreen">
+
+    <canvas id="binaryCanvas"></canvas>
+
+    <div class="intro-interface">
+
+        <div class="intro-header">
+            <span>PR<span class="green">.</span> SYSTEM</span>
+            <span>SECURE CONNECTION / 2026</span>
+        </div>
+
+        <div class="hacker-scene">
+
+            <svg viewBox="0 0 760 420" role="img"
+                 aria-label="A digital silhouette of a person working at a computer">
+
+                <defs>
+                    <pattern id="binaryPattern"
+                             width="110" height="45"
+                             patternUnits="userSpaceOnUse">
+                        <text x="0" y="15" fill="#39FF14"
+                              font-size="13" font-family="monospace">010101</text>
+                        <text x="20" y="34" fill="#00D084"
+                              font-size="13" font-family="monospace">101010</text>
+                    </pattern>
+
+                    <clipPath id="hackerShape">
+                        <path d="
+                            M 235 160
+                            C 230 95 275 45 340 45
+                            C 405 45 450 95 445 160
+                            L 425 190
+                            C 415 215 390 230 370 235
+                            L 440 270
+                            L 465 370
+                            L 180 370
+                            L 205 270
+                            L 280 235
+                            C 255 225 235 200 235 160 Z"/>
+                    </clipPath>
+                </defs>
+
+                <!-- Chair -->
+                <path d="M170 190 L170 330 L210 350"
+                      stroke="#173D27" stroke-width="13" fill="none"/>
+
+                <!-- Binary hacker silhouette -->
+                <g clip-path="url(#hackerShape)">
+                    <rect x="150" y="30" width="350" height="360"
+                          fill="url(#binaryPattern)"/>
+                </g>
+
+                <!-- Computer monitor -->
+                <rect x="470" y="105" width="205" height="145"
+                      rx="7" fill="#0B1710"
+                      stroke="#39FF14" stroke-width="2"/>
+
+                <rect x="483" y="118" width="179" height="119"
+                      fill="#061009"/>
+
+                <text x="497" y="148" fill="#39FF14"
+                      font-size="12" font-family="monospace">
+                    SYSTEM ONLINE
+                </text>
+                <text x="497" y="173" fill="#00D084"
+                      font-size="10" font-family="monospace">
+                    INITIALIZING...
+                </text>
+                <text x="497" y="198" fill="#39FF14"
+                      font-size="10" font-family="monospace">
+                    0101010101
+                </text>
+
+                <path d="M565 250 L565 285 M530 285 L600 285"
+                      stroke="#39FF14" stroke-width="4"/>
+
+                <!-- Desk -->
+                <path d="M105 320 L690 320"
+                      stroke="#39FF14" stroke-width="3"/>
+
+                <path d="M150 320 L135 390 M645 320 L660 390"
+                      stroke="#173D27" stroke-width="7"/>
+
+            </svg>
+
+        </div>
+
+        <div class="intro-system-text">
+            <p class="system-label">ESTABLISHING SECURE SESSION</p>
+            <h1>ACCESS <span>GRANTED</span></h1>
+            <p class="system-subtitle">
+                IDENTITY VERIFIED - WELCOME TO MY DIGITAL SPACE
+            </p>
+        </div>
+
+        <div class="intro-footer">
+            <span>BUILDING. SECURING. INNOVATING.</span>
+            <span id="introStatus">AUTHENTICATING...</span>
+        </div>
+
+    </div>
+</div>
+
+
   <div class="noise"></div>
   <div class="cursor-glow"></div>
 
-  <!-- NAVIGATION -->
-  <header class="nav">
-    <a href="#home" class="brand">PR<span>.</span></a>
+  
+<!-- CYBERPUNK NAVIGATION -->
+<header class="nav">
 
-    <div class="nav-status">
-      <span class="status-dot"></span>
-      AVAILABLE TO CONNECT
-    </div>
+  <a href="#home" class="brand" aria-label="Prithivi Raj - Home">
+    PR<span>.</span>
+    <small>PORTFOLIO / 2026</small>
+  </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-      <span></span><span></span>
-    </button>
+  <div class="nav-status">
+    <span class="status-dot"></span>
+    <span>AVAILABLE TO CONNECT</span>
+  </div>
 
-    <nav class="nav-links" id="navLinks">
-      <a href="#about"><span>01</span> PROFILE</a>
-      <a href="#skills"><span>02</span> SKILLS</a>
-      <a href="#projects"><span>03</span> PROJECTS</a>
-      <a href="#certificates"><span>04</span> CREDENTIALS</a>
-      <a href="#contact"><span>05</span> CONTACT</a>
-    </nav>
-  </header>
+  <button
+    class="menu-toggle"
+    id="menuToggle"
+    aria-label="Toggle navigation"
+    aria-expanded="false"
+    aria-controls="navLinks"
+  >
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+
+    <a href="#about">
+      <span>01</span> PROFILE
+    </a>
+
+    <a href="#skills">
+      <span>02</span> SKILLS
+    </a>
+
+    <a href="#projects">
+      <span>03</span> PROJECTS
+    </a>
+
+    <a href="#cyber-lab">
+      <span>04</span> CYBER LAB
+    </a>
+
+    <a href="#certificates">
+      <span>05</span> CREDENTIALS
+    </a>
+
+    <a href="#journey">
+      <span>06</span> JOURNEY
+    </a>
+
+    <a href="#contact" class="nav-contact">
+      <span>07</span> LET'S CONNECT ↗
+    </a>
+
+  </nav>
+</header>
+
 
   <!-- HERO -->
   <main>
@@ -69,8 +214,8 @@
 
             <div class="hero-sub reveal">
               <p>
-                I build things for the digital world.
-                <span class="hero-highlight">Exploring code, security & technology.</span>
+                I’m an aspiring cybersecurity professional exploring secure development, backend engineering, and innovative technology.
+                <span class="hero-highlight">BUILDING. SECURING. INNOVATING.</span>
               </p>
             </div>
 
@@ -151,493 +296,896 @@
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="about section-padding" id="about">
-      <div class="section-head reveal">
-        <span class="section-number">01 / PROFILE</span>
-        <span class="section-line"></span>
-        <span class="section-small">PERSONAL DOSSIER</span>
-      </div>
+    
 
-      <div class="about-layout">
-        <div class="about-left reveal">
-          <div class="vertical-label">PROFILE DATA</div>
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+  <div class="about-container">
 
-          <h2 class="section-title">
-            A mind built
-            <span>to explore.</span>
-          </h2>
+    <div class="section-heading reveal">
+      <span class="section-kicker">02 / WHO I AM</span>
+      <h2>Beyond the <span>Code.</span></h2>
+      <p class="section-description">
+        A curious mind. A security-first approach. A passion for building.
+      </p>
+    </div>
 
-          <div class="about-quote">
-            <span class="quote-mark">“</span>
-            <p>
-              Curiosity drives me to understand how things work,
-              build solutions and explore the security of digital systems.
-            </p>
-          </div>
+    <div class="about-grid">
+
+      <div class="about-main-card reveal">
+        <div class="about-card-top">
+          <span>PROFILE / PR-07</span>
+          <span class="about-status">
+            <i></i> EXPLORING
+          </span>
         </div>
 
-        <div class="about-right reveal">
-          <p class="about-description">
-            I'm a Computer Science and Engineering student specializing in
-            Cyber Security at Rajalakshmi Engineering College.
-            I enjoy building practical projects, exploring new technologies
-            and continuously improving my programming and problem-solving skills.
-          </p>
+        <h3>Building technology.<br>
+          <span>Thinking security.</span>
+        </h3>
 
-          <div class="dossier-list">
-            <div class="dossier-row">
-              <span>NAME</span>
-              <strong>Prithivi Raj</strong>
-            </div>
+        <p>
+          I'm a Computer Science student specializing in Cyber Security
+          at Rajalakshmi Engineering College, graduating in 2028.
+          I'm passionate about understanding how systems work,
+          identifying security weaknesses, and building safer
+          digital experiences.
+        </p>
 
-            <div class="dossier-row">
-              <span>DEGREE</span>
-              <strong>B.E. Computer Science</strong>
-            </div>
+        <p>
+          Alongside cybersecurity, I'm developing my skills in
+          backend engineering, web development, and cloud technologies
+          through hands-on projects and continuous learning.
+        </p>
 
-            <div class="dossier-row">
-              <span>FOCUS</span>
-              <strong>Cyber Security</strong>
-            </div>
-
-            <div class="dossier-row">
-              <span>INSTITUTION</span>
-              <strong>Rajalakshmi Engineering College</strong>
-            </div>
-
-            <div class="dossier-row">
-              <span>GRADUATION</span>
-              <strong>2028</strong>
-            </div>
-
-            <div class="dossier-row">
-              <span>STATUS</span>
-              <strong class="status-text">LEARNING / BUILDING</strong>
-            </div>
-          </div>
-
-          <div class="about-bottom">
-            <span>PROFILE COMPLETE</span>
-            <span>06 / 06 ENTRIES</span>
-          </div>
+        <div class="about-tags">
+          <span>CYBER SECURITY</span>
+          <span>BACKEND DEVELOPMENT</span>
+          <span>CLOUD TECHNOLOGY</span>
         </div>
       </div>
-    </section>
 
-    <!-- SKILLS -->
-    <section class="skills section-padding" id="skills">
-      <div class="section-head reveal">
-        <span class="section-number">02 / CAPABILITIES</span>
-        <span class="section-line"></span>
-        <span class="section-small">TECHNICAL INVENTORY</span>
-      </div>
+      <div class="about-side">
 
-      <div class="skills-intro reveal">
-        <h2 class="section-title">
-          Tools of the
-          <span>trade.</span>
-        </h2>
-        <p>Technologies and tools I use while learning, building and experimenting.</p>
-      </div>
-
-      <div class="skill-table reveal">
-        <div class="skill-table-head">
-          <span>REF</span>
-          <span>TECHNOLOGY</span>
-          <span>DOMAIN</span>
-          <span>STATUS</span>
+        <div class="about-info-card reveal">
+          <span class="about-card-number">01</span>
+          <span class="about-info-icon">⌘</span>
+          <h4>MY APPROACH</h4>
+          <p>Learn by building, experiment with technology, and think security-first.</p>
         </div>
 
-        <div class="skill-row">
+        <div class="about-info-card reveal">
+          <span class="about-card-number">02</span>
+          <span class="about-info-icon">⌁</span>
+          <h4>CURRENT FOCUS</h4>
+          <p>Secure web applications, Python backend development, and cloud security.</p>
+        </div>
+
+        <div class="about-info-card reveal">
+          <span class="about-card-number">03</span>
+          <span class="about-info-icon">↗</span>
+          <h4>MY GOAL</h4>
+          <p>Grow into a cybersecurity professional who builds and protects reliable systems.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    
+
+<!-- SKILLS SECTION -->
+<section class="skills" id="skills">
+  <div class="skills-container">
+
+    <div class="section-heading reveal">
+      <span class="section-kicker">03 / TECHNICAL ARSENAL</span>
+      <h2>My <span>Skills.</span></h2>
+      <p class="section-description">
+        Technologies and tools I'm learning and using to build secure solutions.
+      </p>
+    </div>
+
+    <div class="skills-dashboard">
+
+      <!-- CYBERSECURITY -->
+      <div class="skill-panel reveal">
+        <div class="skill-panel-heading">
+          <span class="skill-icon">⌘</span>
+          <div>
+            <h3>Cybersecurity</h3>
+            <p>Security concepts & practical learning</p>
+          </div>
           <span class="skill-index">01</span>
-          <span class="skill-name">Java</span>
-          <span class="skill-domain">PROGRAMMING</span>
-          <span class="skill-status"><i></i> ACTIVE</span>
         </div>
 
-        <div class="skill-row">
+        <div class="skill-list">
+          <div class="skill-item">
+            <div><span>Web Application Security</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 70%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div><span>Burp Suite</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 65%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div><span>Network Security</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 60%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div><span>Threat Analysis</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 60%"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROGRAMMING -->
+      <div class="skill-panel reveal">
+        <div class="skill-panel-heading">
+          <span class="skill-icon">⌨</span>
+          <div>
+            <h3>Programming</h3>
+            <p>Languages & development</p>
+          </div>
           <span class="skill-index">02</span>
-          <span class="skill-name">Python</span>
-          <span class="skill-domain">PROGRAMMING</span>
-          <span class="skill-status"><i></i> ACTIVE</span>
         </div>
 
-        <div class="skill-row">
+        <div class="skill-list">
+          <div class="skill-item">
+            <div><span>Python</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 65%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div><span>Java</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 60%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div><span>JavaScript</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 55%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div><span>SQL</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 55%"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DEVELOPMENT -->
+      <div class="skill-panel reveal">
+        <div class="skill-panel-heading">
+          <span class="skill-icon">⌁</span>
+          <div>
+            <h3>Development</h3>
+            <p>Building applications & interfaces</p>
+          </div>
           <span class="skill-index">03</span>
-          <span class="skill-name">HTML / CSS</span>
-          <span class="skill-domain">WEB DEVELOPMENT</span>
-          <span class="skill-status"><i></i> ACTIVE</span>
         </div>
 
-        <div class="skill-row">
+        <div class="skill-list">
+          <div class="skill-item">
+            <div><span>HTML & CSS</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 70%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div><span>Flask</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 55%"></span></div>
+          </div>
+          <div class="skill-item">
+            <div><span>Backend Development</span><span>Learning</span></div>
+            <div class="skill-track"><span style="--skill-level: 50%"></span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TOOLS -->
+      <div class="skill-panel reveal">
+        <div class="skill-panel-heading">
+          <span class="skill-icon">⚙</span>
+          <div>
+            <h3>Tools & Platforms</h3>
+            <p>Development and cloud environments</p>
+          </div>
           <span class="skill-index">04</span>
-          <span class="skill-name">JavaScript</span>
-          <span class="skill-domain">WEB DEVELOPMENT</span>
-          <span class="skill-status"><i></i> ACTIVE</span>
         </div>
 
-        <div class="skill-row">
-          <span class="skill-index">05</span>
-          <span class="skill-name">SQL</span>
-          <span class="skill-domain">DATABASE</span>
-          <span class="skill-status"><i></i> ACTIVE</span>
-        </div>
-
-        <div class="skill-row">
-          <span class="skill-index">06</span>
-          <span class="skill-name">Git / GitHub</span>
-          <span class="skill-domain">VERSION CONTROL</span>
-          <span class="skill-status"><i></i> ACTIVE</span>
+        <div class="tool-tags">
+          <span>Git</span>
+          <span>GitHub</span>
+          <span>VS Code</span>
+          <span>Microsoft Azure</span>
+          <span>Azure Pipelines</span>
+          <span>TryHackMe</span>
+          <span>Burp Suite</span>
         </div>
       </div>
 
-      <div class="skills-footer reveal">
-        <span>CONTINUOUS LEARNING</span>
-        <div class="skills-bar"><span></span></div>
-        <span>IN PROGRESS</span>
-      </div>
-    </section>
+    </div>
 
-    <!-- PROJECT ARCHIVE -->
-    <section class="projects section-padding" id="projects">
-      <div class="section-head reveal">
-        <span class="section-number">03 / PROJECTS</span>
-        <span class="section-line"></span>
-        <span class="section-small">PROJECT ARCHIVE</span>
-      </div>
+    <div class="skills-note reveal">
+      <span class="note-dot"></span>
+      Continuously learning. Always building. Always improving.
+    </div>
 
-      <div class="projects-intro reveal">
+  </div>
+</section>
+
+
+
+    
+<!-- PROJECTS SECTION -->
+<section class="projects" id="projects">
+  <div class="projects-container">
+
+    <div class="section-heading reveal">
+      <span class="section-kicker">04 / SELECTED WORK</span>
+      <h2>Things I've <span>Built.</span></h2>
+      <p class="section-description">
+        A collection of projects, experiments, and practical learning.
+      </p>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- CLOUDVAULT -->
+      <article class="project-card reveal">
+        <div class="project-image-wrap">
+          <img src="assets/cloudvault.png" alt="CloudVault project preview">
+          <span class="project-number">01 / 04</span>
+          <span class="project-type">CLOUD SECURITY</span>
+        </div>
+        <div class="project-content">
+          <div class="project-card-top">
+            <span>01 — CLOUD APPLICATION</span>
+            <span class="project-status">PROJECT</span>
+          </div>
+          <h3>CloudVault</h3>
+          <p>
+            A secure file management application built with Flask,
+            featuring cloud storage integration and Azure deployment.
+          </p>
+          <div class="project-tech">
+            <span>Python</span>
+            <span>Flask</span>
+            <span>Azure</span>
+            <span>Pytest</span>
+          </div>
+          <a href="https://github.com/Prithivi07-raj/CloudVault"
+             target="_blank" rel="noopener noreferrer"
+             class="project-visit">
+            VIEW ON GITHUB <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- LOGISTICS DASHBOARD -->
+      <article class="project-card reveal">
+        <div class="project-image-wrap">
+          <img src="assets/logistics-dashboard.png" alt="Logistics Dashboard project preview">
+          <span class="project-number">02 / 04</span>
+          <span class="project-type">DASHBOARD</span>
+        </div>
+        <div class="project-content">
+          <div class="project-card-top">
+            <span>02 — DATA VISUALIZATION</span>
+            <span class="project-status">PROJECT</span>
+          </div>
+          <h3>Logistics Dashboard</h3>
+          <p>
+            A dashboard project focused on presenting logistics
+            information and making operational data easier to understand.
+          </p>
+          <div class="project-tech">
+            <span>Dashboard</span>
+            <span>Web Development</span>
+          </div>
+          <a href="https://github.com/Prithivi07-raj/logistics-dashboard"
+             target="_blank" rel="noopener noreferrer"
+             class="project-visit">
+            VIEW ON GITHUB <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- FINDIT -->
+      <article class="project-card reveal">
+        <div class="project-image-wrap">
+          <img src="assets/findit.png" alt="FindIt project preview">
+          <span class="project-number">03 / 04</span>
+          <span class="project-type">WEB APPLICATION</span>
+        </div>
+        <div class="project-content">
+          <div class="project-card-top">
+            <span>03 — APPLICATION</span>
+            <span class="project-status">PROJECT</span>
+          </div>
+          <h3>FindIt</h3>
+          <p>
+            A web application project designed to help users
+            find information through a simple interface.
+          </p>
+          <div class="project-tech">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+          </div>
+          <a href="https://github.com/Prithivi07-raj/FindIt"
+             target="_blank" rel="noopener noreferrer"
+             class="project-visit">
+            VIEW ON GITHUB <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- LINKSENTINEL -->
+      <article class="project-card reveal">
+        <div class="project-image-wrap">
+          <img src="assets/linksentinel.png" alt="LinkSentinel project preview">
+          <span class="project-number">04 / 04</span>
+          <span class="project-type">CYBERSECURITY</span>
+        </div>
+        <div class="project-content">
+          <div class="project-card-top">
+            <span>04 — SECURITY PROJECT</span>
+            <span class="project-status">PROJECT</span>
+          </div>
+          <h3>LinkSentinel</h3>
+          <p>
+            A cybersecurity project focused on link-related
+            security and helping users assess suspicious URLs.
+          </p>
+          <div class="project-tech">
+            <span>Cybersecurity</span>
+            <span>Web Technology</span>
+          </div>
+          <a href="https://github.com/Prithivi07-raj/LinkSentinel"
+             target="_blank" rel="noopener noreferrer"
+             class="project-visit">
+            VIEW ON GITHUB <span>↗</span>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="projects-bottom reveal">
+      <span>MORE EXPERIMENTS & CODE</span>
+      <a href="https://github.com/Prithivi07-raj"
+         target="_blank" rel="noopener noreferrer">
+        EXPLORE MY GITHUB ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- CYBERSECURITY LAB -->
+<section class="cyber-lab" id="cyber-lab">
+  <div class="lab-container">
+
+    <div class="section-heading reveal">
+      <span class="section-kicker">05 / SECURITY RESEARCH</span>
+      <h2>Cybersecurity <span>Lab.</span></h2>
+      <p class="section-description">
+        Learning security concepts through guided labs, practical exercises,
+        and continuous exploration.
+      </p>
+    </div>
+
+    <div class="lab-intro reveal">
+      <div class="lab-intro-icon">⌘</div>
+      <div>
+        <span>LEARNING ENVIRONMENT / ACTIVE</span>
+        <h3>Understand. Explore. Secure.</h3>
+        <p>
+          Exploring web security, network defence, vulnerability awareness,
+          and threat intelligence through structured learning.
+        </p>
+      </div>
+    </div>
+
+    <div class="lab-grid">
+
+      <article class="lab-card reveal">
+        <span class="lab-card-number">01</span>
+        <span class="lab-card-icon">⌕</span>
+        <h3>Web Application Security</h3>
+        <p>
+          Learning common web application security weaknesses
+          and secure development practices.
+        </p>
+        <div class="lab-topics">
+          <span>XSS</span>
+          <span>CSRF</span>
+          <span>IDOR</span>
+          <span>OWASP</span>
+        </div>
+      </article>
+
+      <article class="lab-card reveal">
+        <span class="lab-card-number">02</span>
+        <span class="lab-card-icon">⌁</span>
+        <h3>Network Security</h3>
+        <p>
+          Exploring network fundamentals, defensive security,
+          and ways to understand network threats.
+        </p>
+        <div class="lab-topics">
+          <span>Networking</span>
+          <span>Firewalls</span>
+          <span>IDS / IPS</span>
+        </div>
+      </article>
+
+      <article class="lab-card reveal">
+        <span class="lab-card-number">03</span>
+        <span class="lab-card-icon">◈</span>
+        <h3>Threat Intelligence</h3>
+        <p>
+          Learning how security teams collect, interpret,
+          and use threat information.
+        </p>
+        <div class="lab-topics">
+          <span>Threat Hunting</span>
+          <span>Threat Intel</span>
+          <span>SOC</span>
+        </div>
+      </article>
+
+      <article class="lab-card reveal">
+        <span class="lab-card-number">04</span>
+        <span class="lab-card-icon">⌨</span>
+        <h3>Security Testing</h3>
+        <p>
+          Developing practical familiarity with security
+          testing concepts and assessment tools.
+        </p>
+        <div class="lab-topics">
+          <span>Burp Suite</span>
+          <span>Vulnerability Testing</span>
+          <span>Red Team Basics</span>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="lab-rooms reveal">
+      <div class="lab-rooms-heading">
         <div>
-          <h2 class="section-title">
-            Things I've
-            <span>engineered.</span>
-          </h2>
+          <span class="section-kicker">PRACTICAL LEARNING</span>
+          <h3>TryHackMe Learning Log</h3>
         </div>
-        <p>Selected experiments, applications and builds from my development journey.</p>
+        <span class="lab-platform">TRYHACKME</span>
       </div>
 
-      <div class="archive-layout reveal">
-
-        <div class="archive-list" role="tablist" aria-label="Projects">
-
-          <button class="project-selector active"
-            role="tab" aria-selected="true" data-project="0">
-            <span class="project-selector-number">01</span>
-            <span class="project-selector-info">
-              <strong>CloudVault</strong>
-              <small>STORAGE / APPLICATION</small>
-            </span>
-            <span class="project-arrow">↗</span>
-          </button>
-
-          <button class="project-selector"
-            role="tab" aria-selected="false" data-project="1">
-            <span class="project-selector-number">02</span>
-            <span class="project-selector-info">
-              <strong>Logistics Dashboard</strong>
-              <small>DASHBOARD / DATA</small>
-            </span>
-            <span class="project-arrow">↗</span>
-          </button>
-
-          <button class="project-selector"
-            role="tab" aria-selected="false" data-project="2">
-            <span class="project-selector-number">03</span>
-            <span class="project-selector-info">
-              <strong>FindIt</strong>
-              <small>APPLICATION / UTILITY</small>
-            </span>
-            <span class="project-arrow">↗</span>
-          </button>
-
-          <button class="project-selector"
-            role="tab" aria-selected="false" data-project="3">
-            <span class="project-selector-number">04</span>
-            <span class="project-selector-info">
-              <strong>LinkSentinel</strong>
-              <small>CYBER SECURITY / HACKATHON</small>
-            </span>
-            <span class="project-arrow">↗</span>
-          </button>
-
+      <div class="room-list">
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Threat Hunting Foothold</span>
+          <span class="room-category">THREAT HUNTING</span>
         </div>
-
-        <div class="project-detail" role="tabpanel">
-          <div class="project-preview">
-            <div class="preview-top">
-              <span id="projectCategory">PROJECT / 01</span>
-              <span>PREVIEW</span>
-            </div>
-
-            <div class="preview-image-wrap">
-              <img id="projectImage" src="assets/cloudvault.png" alt="CloudVault project screenshot">
-              <div class="preview-overlay"></div>
-              <span class="preview-watermark" id="previewWatermark">01</span>
-            </div>
-
-            <div class="preview-bottom">
-              <span id="projectLabel">CLOUDVAULT</span>
-              <span>PROJECT ARCHIVE</span>
-            </div>
-          </div>
-
-          <div class="project-information">
-            <div class="project-info-meta">
-              <span id="projectNumber">ARCHIVE ENTRY — 01</span>
-              <span class="project-availability">● DOCUMENTED</span>
-            </div>
-
-            <h3 id="projectTitle">CloudVault</h3>
-
-            <p id="projectDescription">
-              A project designed around cloud storage and digital file management.
-            </p>
-
-            <div class="project-tags" id="projectTags">
-              <span>PROJECT</span>
-              <span>DEVELOPMENT</span>
-            </div>
-
-            <div class="project-info-bottom">
-              <a id="projectLink"
-                href="https://github.com/Prithivi07-raj/CloudVault"
-                target="_blank" rel="noopener noreferrer"
-                class="project-github">
-                VIEW SOURCE <span>↗</span>
-              </a>
-
-              <span class="project-counter" id="projectCounter">01 / 04</span>
-            </div>
-          </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Threat Hunting Introduction</span>
+          <span class="room-category">THREAT HUNTING</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Red Team Fundamentals</span>
+          <span class="room-category">RED TEAM</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Burp Suite Repeater</span>
+          <span class="room-category">WEB SECURITY</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Vulnerabilities 101</span>
+          <span class="room-category">FUNDAMENTALS</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Defensive Security Intro</span>
+          <span class="room-category">BLUE TEAM</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Offensive Security Intro</span>
+          <span class="room-category">RED TEAM</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Threat Intelligence for SOC</span>
+          <span class="room-category">SOC</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>Google Dorking</span>
+          <span class="room-category">OSINT</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>CSRF</span>
+          <span class="room-category">WEB SECURITY</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>XSS</span>
+          <span class="room-category">WEB SECURITY</span>
+        </div>
+        <div class="room-item">
+          <span class="room-check">✓</span>
+          <span>OWASP Learning Modules</span>
+          <span class="room-category">APP SECURITY</span>
         </div>
       </div>
 
-      <div class="projects-end reveal">
-        <span>END OF PROJECT ARCHIVE</span>
-        <span>MORE EXPERIMENTS TO COME ↗</span>
-      </div>
-    </section>
+      <a class="lab-platform-link"
+         href="https://tryhackme.com/"
+         target="_blank" rel="noopener noreferrer">
+        EXPLORE TRYHACKME <span>↗</span>
+      </a>
+    </div>
 
-    <!-- CERTIFICATES -->
-    <section class="certificates section-padding" id="certificates">
-      <div class="section-head reveal">
-        <span class="section-number">04 / CREDENTIALS</span>
-        <span class="section-line"></span>
-        <span class="section-small">VERIFICATION ARCHIVE</span>
-      </div>
+  </div>
+</section>
 
-      <div class="cert-intro reveal">
-        <h2 class="section-title">
-          Proof of
-          <span>progress.</span>
-        </h2>
-        <p>Learning experiences and milestones documented through certifications.</p>
-      </div>
 
-      <div class="cert-grid">
+<!-- CERTIFICATES SECTION -->
+<section class="certificates" id="certificates">
+  <div class="certificates-container">
 
-        <article class="cert-item reveal">
-          <div class="cert-image-container">
-            <img src="assets/internpe-certificate.jpeg"
-              alt="InternPe Cyber Security Internship Certificate">
-            <button class="cert-view" data-cert="0" aria-label="View InternPe certificate">
-              VIEW DOCUMENT <span>↗</span>
-            </button>
-            <span class="cert-stamp">CERT / 001</span>
-          </div>
+    <div class="section-heading reveal">
+      <span class="section-kicker">06 / ACHIEVEMENTS & LEARNING</span>
+      <h2>Learning in <span>Progress.</span></h2>
+      <p class="section-description">
+        Certifications and training experiences that support my
+        journey in cybersecurity and technology.
+      </p>
+    </div>
 
-          <div class="cert-meta">
-            <span>01 / INTERNSHIP</span>
-            <span>2026</span>
-          </div>
+    <div class="certificate-grid">
 
-          <h3>Cyber Security Internship</h3>
+      <!-- INTERNPE -->
+      <article class="certificate-card reveal">
+        <div class="certificate-image">
+          <img src="assets/internpe-certificate.jpeg"
+               alt="InternPe cybersecurity internship certificate">
+          <span class="certificate-label">01 / INTERNSHIP</span>
+          <button class="cert-view"
+                  type="button"
+                  data-cert="0"
+                  aria-label="View InternPe certificate">
+            VIEW CERTIFICATE <span>↗</span>
+          </button>
+        </div>
+
+        <div class="certificate-info">
+          <span class="certificate-category">INTERNSHIP EXPERIENCE</span>
+          <h3>Cybersecurity Internship</h3>
           <p>InternPe</p>
+        </div>
+      </article>
 
-          <div class="cert-date">
-            <span>22 DEC 2025</span>
-            <span>—</span>
-            <span>04 JAN 2026</span>
-          </div>
-        </article>
-
-        <article class="cert-item reveal">
-          <div class="cert-image-container">
-            <img src="assets/pantech-certificate.jpeg"
-              alt="Pantech Solutions Internet of Things Certificate">
-            <button class="cert-view" data-cert="1" aria-label="View IoT certificate">
-              VIEW DOCUMENT <span>↗</span>
-            </button>
-            <span class="cert-stamp">CERT / 002</span>
-          </div>
-
-          <div class="cert-meta">
-            <span>02 / TRAINING</span>
-            <span>2026</span>
-          </div>
-
-          <h3>Internet of Things (IoT)</h3>
-          <p>Pantech Solutions Pvt. Ltd.</p>
-
-          <div class="cert-date">
-            <span>10 JUN 2026</span>
-            <span>—</span>
-            <span>10 JUL 2026</span>
-          </div>
-        </article>
-
-      </div>
-
-      <div class="cert-footer reveal">
-        <span>DOCUMENTS / 02</span>
-        <span>CLICK TO INSPECT</span>
-      </div>
-    </section>
-
-    <!-- JOURNEY -->
-    <section class="journey section-padding" id="journey">
-      <div class="section-head reveal">
-        <span class="section-number">05 / JOURNEY</span>
-        <span class="section-line"></span>
-        <span class="section-small">TIMELINE</span>
-      </div>
-
-      <div class="journey-intro reveal">
-        <h2 class="section-title">
-          In the
-          <span>making.</span>
-        </h2>
-      </div>
-
-      <div class="timeline">
-
-        <div class="timeline-item reveal">
-          <div class="timeline-year">2024 — 2028</div>
-          <div class="timeline-node"></div>
-          <div class="timeline-content">
-            <span>EDUCATION / 001</span>
-            <h3>B.E. Computer Science & Engineering</h3>
-            <p>Rajalakshmi Engineering College</p>
-            <small>Specialization: Cyber Security</small>
-          </div>
+      <!-- PANTECH -->
+      <article class="certificate-card reveal">
+        <div class="certificate-image">
+          <img src="assets/pantech-certificate.jpeg"
+               alt="Pantech IoT training certificate">
+          <span class="certificate-label">02 / TRAINING</span>
+          <button class="cert-view"
+                  type="button"
+                  data-cert="1"
+                  aria-label="View Pantech certificate">
+            VIEW CERTIFICATE <span>↗</span>
+          </button>
         </div>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-year">2025 — 2026</div>
-          <div class="timeline-node"></div>
-          <div class="timeline-content">
-            <span>EXPERIENCE / 002</span>
-            <h3>Cyber Security Internship</h3>
-            <p>InternPe</p>
-            <small>22 December 2025 — 04 January 2026</small>
-          </div>
+        <div class="certificate-info">
+          <span class="certificate-category">TECHNICAL TRAINING</span>
+          <h3>IoT Training</h3>
+          <p>Pantech Solutions</p>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="certificate-footer reveal">
+      <span>CONTINUOUS LEARNING / 2026</span>
+      <span>MORE TO COME <span class="footer-arrow">↗</span></span>
+    </div>
+
+  </div>
+</section>
+
+<!-- CERTIFICATE VIEWER MODAL -->
+<div class="cert-modal" id="certModal">
+  <div class="cert-modal-content">
+
+    <button class="cert-modal-close"
+            id="closeModal"
+            type="button"
+            aria-label="Close certificate viewer">
+      ×
+    </button>
+
+    <div class="cert-modal-heading">
+      <span id="modalCertLabel">CERTIFICATE / 01</span>
+      <span id="modalCertCounter">01 / 02</span>
+    </div>
+
+    <img id="modalCertImage"
+         src=""
+         alt="Selected certificate">
+
+    <div class="cert-modal-controls">
+      <button id="prevCert" type="button" aria-label="Previous certificate">
+        ← PREVIOUS
+      </button>
+      <button id="nextCert" type="button" aria-label="Next certificate">
+        NEXT →
+      </button>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- JOURNEY SECTION -->
+<section class="journey" id="journey">
+  <div class="journey-container">
+
+    <div class="section-heading reveal">
+      <span class="section-kicker">07 / MY JOURNEY</span>
+      <h2>The Path I'm <span>Building.</span></h2>
+      <p class="section-description">
+        Every experience, project, and learning milestone
+        contributes to my growth.
+      </p>
+    </div>
+
+    <div class="journey-timeline">
+
+      <!-- EDUCATION -->
+      <article class="journey-item reveal">
+        <div class="journey-marker">
+          <span>01</span>
         </div>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-year">2026</div>
-          <div class="timeline-node"></div>
-          <div class="timeline-content">
-            <span>TRAINING / 003</span>
-            <h3>Internet of Things</h3>
-            <p>Pantech Solutions Pvt. Ltd.</p>
-            <small>10 June 2026 — 10 July 2026</small>
+        <div class="journey-card">
+          <div class="journey-card-top">
+            <span class="journey-type">EDUCATION</span>
+            <span class="journey-period">2024 — 2028</span>
           </div>
-        </div>
 
-        <div class="timeline-item future reveal">
-          <div class="timeline-year">ONGOING</div>
-          <div class="timeline-node"></div>
-          <div class="timeline-content">
-            <span>MISSION / 004</span>
-            <h3>Explore. Build. Learn.</h3>
-            <p>Expanding technical knowledge through projects and exploration.</p>
-            <small>STATUS / ACTIVE</small>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact section-padding" id="contact">
-      <div class="section-head reveal">
-        <span class="section-number">06 / CONNECTION</span>
-        <span class="section-line"></span>
-        <span class="section-small">OPEN CHANNEL</span>
-      </div>
-
-      <div class="contact-layout reveal">
-        <div class="contact-main">
-          <span class="contact-eyebrow">LET'S CONNECT /</span>
-
-          <h2>
-            Have an idea?
-            <span>Let's build.</span>
-          </h2>
+          <h3>Computer Science Engineering</h3>
+          <h4>Cyber Security Specialization</h4>
 
           <p>
-            Interested in technology, projects or collaboration?
-            Reach out and let's connect.
+            Pursuing Computer Science Engineering with a
+            specialization in Cyber Security at
+            Rajalakshmi Engineering College.
           </p>
 
-          <a class="contact-email"
-            href="mailto:prithiviraj.s.2024.csecs@rajalakshmi.edu.in">
-            SEND A MESSAGE <span>↗</span>
+          <div class="journey-tags">
+            <span>COMPUTER SCIENCE</span>
+            <span>CYBER SECURITY</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- IOT TRAINING -->
+      <article class="journey-item reveal">
+        <div class="journey-marker">
+          <span>02</span>
+        </div>
+
+        <div class="journey-card">
+          <div class="journey-card-top">
+            <span class="journey-type">TECHNICAL TRAINING</span>
+            <span class="journey-period">TRAINING EXPERIENCE</span>
+          </div>
+
+          <h3>IoT Training</h3>
+          <h4>Pantech Solutions</h4>
+
+          <p>
+            Completed a one-month IoT training experience,
+            gaining exposure to Internet of Things concepts
+            and connected technologies.
+          </p>
+
+          <div class="journey-tags">
+            <span>INTERNET OF THINGS</span>
+            <span>TECHNICAL LEARNING</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- INTERNSHIP -->
+      <article class="journey-item reveal">
+        <div class="journey-marker">
+          <span>03</span>
+        </div>
+
+        <div class="journey-card">
+          <div class="journey-card-top">
+            <span class="journey-type">INTERNSHIP</span>
+            <span class="journey-period">INTERNSHIP EXPERIENCE</span>
+          </div>
+
+          <h3>Cybersecurity Internship</h3>
+          <h4>InternPe</h4>
+
+          <p>
+            Gained internship experience in the cybersecurity
+            domain and developed a stronger interest in
+            understanding and securing digital systems.
+          </p>
+
+          <div class="journey-tags">
+            <span>CYBERSECURITY</span>
+            <span>INDUSTRY EXPOSURE</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- PROJECTS -->
+      <article class="journey-item reveal">
+        <div class="journey-marker">
+          <span>04</span>
+        </div>
+
+        <div class="journey-card">
+          <div class="journey-card-top">
+            <span class="journey-type">PROJECT DEVELOPMENT</span>
+            <span class="journey-period">ONGOING LEARNING</span>
+          </div>
+
+          <h3>Building Practical Projects</h3>
+          <h4>Development & Security</h4>
+
+          <p>
+            Exploring practical development through projects
+            including CloudVault, LinkSentinel, FindIt,
+            and Logistics Dashboard.
+          </p>
+
+          <div class="journey-tags">
+            <span>PYTHON</span>
+            <span>FLASK</span>
+            <span>AZURE</span>
+            <span>WEB TECHNOLOGY</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- CURRENT -->
+      <article class="journey-item journey-current reveal">
+        <div class="journey-marker">
+          <span>05</span>
+        </div>
+
+        <div class="journey-card">
+          <div class="journey-card-top">
+            <span class="journey-type">CURRENT FOCUS</span>
+            <span class="journey-live">
+              <i></i> IN PROGRESS
+            </span>
+          </div>
+
+          <h3>Learning. Building. Improving.</h3>
+          <h4>My Next Chapter</h4>
+
+          <p>
+            Strengthening programming and backend development
+            skills while exploring application security,
+            cloud technologies, and secure software design.
+          </p>
+
+          <div class="journey-tags">
+            <span>BACKEND DEVELOPMENT</span>
+            <span>APPLICATION SECURITY</span>
+            <span>CLOUD SECURITY</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="journey-ending reveal">
+      <span class="journey-ending-line"></span>
+      <p>THE JOURNEY CONTINUES...</p>
+      <span class="journey-ending-line"></span>
+    </div>
+
+  </div>
+</section>
+
+
+    
+<section class="contact section" id="contact">
+  <div class="contact-container">
+
+    <div class="section-heading reveal">
+      <span class="section-kicker">ESTABLISH CONNECTION</span>
+      <h2>Let's <span>Connect.</span></h2>
+      <p>
+        Have a project idea, collaboration opportunity, or just want to
+        talk about cybersecurity and technology? Feel free to reach out.
+      </p>
+    </div>
+
+    <div class="contact-terminal reveal">
+      <div class="contact-terminal-header">
+        <div class="terminal-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <span class="terminal-window-title">connection_request.sh</span>
+        <span class="terminal-live">● ONLINE</span>
+      </div>
+
+      <div class="contact-terminal-body">
+        <div class="contact-prompt">
+          <span>visitor@portfolio:~$</span> initiate_connection
+        </div>
+
+        <h3>Let's build something <span>meaningful.</span></h3>
+
+        <p class="contact-message">
+          I'm open to learning opportunities, technical discussions,
+          and collaborative projects in cybersecurity and software development.
+        </p>
+
+        <a
+          class="contact-email"
+          href="mailto:prithiviraj.s.2024.csecs@rajalakshmi.edu.in"
+        >
+          <span class="email-icon">✉</span>
+          <span>prithiviraj.s.2024.csecs@rajalakshmi.edu.in</span>
+          <span class="email-arrow">↗</span>
+        </a>
+
+        <div class="contact-divider"></div>
+
+        <div class="contact-social-heading">
+          <span>FIND ME ON</span>
+          <span class="contact-social-line"></span>
+        </div>
+
+        <div class="contact-socials">
+          <a
+            href="https://github.com/Prithivi07-raj"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>GitHub</span>
+            <span>↗</span>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/prithivi-raj-090174332/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span>LinkedIn</span>
+            <span>↗</span>
           </a>
         </div>
 
-        <div class="contact-terminal">
-          <div class="terminal-head">
-            <div class="terminal-dots">
-              <i></i><i></i><i></i>
-            </div>
-            <span>contact.log</span>
-            <span>SYS/06</span>
-          </div>
-
-          <div class="contact-log">
-            <div class="contact-log-row">
-              <span>01</span>
-              <a href="mailto:prithiviraj.s.2024.csecs@rajalakshmi.edu.in">
-                EMAIL <span>↗</span>
-              </a>
-            </div>
-
-            <div class="contact-log-row">
-              <span>02</span>
-              <a href="https://github.com/Prithivi07-raj"
-                target="_blank" rel="noopener noreferrer">
-                GITHUB <span>↗</span>
-              </a>
-            </div>
-
-            <div class="contact-log-row">
-              <span>03</span>
-              <a href="https://www.linkedin.com/in/prithivi-raj-090174332/"
-                target="_blank" rel="noopener noreferrer">
-                LINKEDIN <span>↗</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="contact-log-footer">
-            <span>CONNECTION STATUS</span>
-            <span><i></i> OPEN</span>
-          </div>
+        <div class="contact-terminal-footer">
+          <span>STATUS: READY TO CONNECT</span>
+          <span>END OF TRANSMISSION_</span>
         </div>
       </div>
+    </div>
 
-      <div class="contact-big-text reveal">
-        PR<span>.</span>
-      </div>
-
-      <div class="end-file reveal">
-        <span>END OF FILE — PRITHIVI RAJ</span>
-        <span>© <span id="year"></span> / ALL SYSTEMS NOMINAL</span>
-      </div>
-    </section>
-
+  </div>
+</section>
   </main>
 
   <!-- CERTIFICATE VIEWER -->
